@@ -16,3 +16,6 @@ Website portfolio cá nhân, nội dung tiếng Việt.
 Lưu ý: Bộ PDF gốc được cung cấp riêng để chủ sở hữu lưu trữ; cần tải lên thư mục pdfs/ nếu muốn mở trực tiếp từ website công khai.
 
 Cập nhật: workflow GitHub Actions được cấu hình để tự bật GitHub Pages và xuất bản khi có thay đổi trên nhánh main.
+
+
+Portfolio được xuất bản qua GitHub Actions và GitHub Pages. Nếu vừa bật Pages, workflow sẽ tự triển khai ở lần cập nhật tiếp theo.
