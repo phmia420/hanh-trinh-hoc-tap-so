@@ -14,3 +14,5 @@ Website portfolio cá nhân, nội dung tiếng Việt.
 - script.js: menu di động.
 
 Lưu ý: Bộ PDF gốc được cung cấp riêng để chủ sở hữu lưu trữ; cần tải lên thư mục pdfs/ nếu muốn mở trực tiếp từ website công khai.
+
+Cập nhật: workflow GitHub Actions được cấu hình để tự bật GitHub Pages và xuất bản khi có thay đổi trên nhánh main.
